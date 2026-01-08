@@ -58,3 +58,5 @@ Happy optimizing!
 
 ## Author
 Manit Srivastava
+
+srivastavmanit1814@gmail.com
